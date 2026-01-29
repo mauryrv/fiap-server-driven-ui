@@ -5,7 +5,7 @@ export const getMockSchema = async () => {
         {
           type: 'Text',
           props: {
-            text: 'Olá, esta tela veio do servidor!!!',
+            text: 'Olá, esta tela veio do servidor 222222222!!!',
           },
         },
         {
